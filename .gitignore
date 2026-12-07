@@ -1,0 +1,39 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# dbt
+dbt/olist_dbt/target/
+dbt/olist_dbt/logs/
+dbt/olist_dbt/dbt_packages/
+
+# Airflow logs
+Airflow/logs/
+
+# Local generated CSV files
+customers.csv
+geolocation.csv
+sellers.csv
+product_category_name_translation.csv
+products.csv
+orders.csv
+order_items.csv
+order_payments.csv
+order_reviews.csv
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Root generated logs
+logs/

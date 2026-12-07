@@ -1,0 +1,10 @@
+{{ config(materialized='table') }}
+
+SELECT
+    order_id,
+    payment_sequential,
+    payment_type,
+    payment_installments,
+    payment_value,
+    installment_valid
+FROM {{ ref('stg_order_payments') }}
